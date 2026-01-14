@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans 
+	http://www.springframework.org/schema/beans/spring-beans-2.0.xsd">
+		<bean id="QS" class="fr.uvsq.spring.project.entity.QuestionnaireSport">		</bean>
+		<bean id="QJ" class="fr.uvsq.spring.project.entity.QuestionnaireJava">		</bean>
+		<bean id="QY" class="fr.uvsq.spring.project.entity.QuestionnaireYoga">		</bean>
+		<bean id="Fr" class="fr.uvsq.spring.project.entity.Francais">		</bean>
+		<bean id="Angl" class="fr.uvsq.spring.project.entity.Anglais">		</bean>
+		<bean id="Win" class="fr.uvsq.spring.project.entity.Windows">		</bean>
+		<bean id="Unx" class="fr.uvsq.spring.project.entity.Unix">		</bean>
+		<bean id="ServQ" class="fr.uvsq.spring.project.service.FournisseurDeQuestions">
+			<property name="lesQuestions" ref="QJ"/>
+		</bean>
+		<bean id="titi" class="fr.uvsq.spring.project.service.FournisseurDeQuestions">
+			<property name="lesQuestions" ref="QY"/>
+		</bean>
+		<bean id="choixEnvironnement" class="fr.uvsq.spring.project.service.ConfigureLangueSysteme">
+			<property name="langue" ref="Fr"/>
+			<property name="systeme" ref="Win"/>
+		</bean>		
+	</beans>
+		
